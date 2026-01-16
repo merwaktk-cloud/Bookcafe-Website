@@ -1,0 +1,214 @@
+header {
+    background-color:  rgba(160, 82, 45, 0.9);
+    padding: 10px 20px; /* Padding above/below and left/right */ 
+}
+
+nav {
+    display: flex; 
+    justify-content: space-between; /* Pushes items to the far ends: logo left, links right */
+    align-items: center;
+}
+nav img{
+    height: 80px;
+    width: 80px;
+}
+ nav a{
+    color: white;
+    font-size: 1.1em; /* Adjust font size */
+    padding: 5px 15px;
+ }
+nav a:hover {
+    color: rgb(66, 42, 11); /* Change color on hover */
+}
+
+.bg{
+    background-image: url(bg.jpeg);
+
+}
+.hero{
+     position: relative; /* Needed for positioning content relative to the background */
+    height: 60vh; /* Full viewport height */
+   
+    display: flex; /* Use flexbox for easy centering */
+    justify-content: center; /* Center horizontally */
+    align-items: center; 
+    color: white;
+    text-shadow: 2px 2px 2px rgb(100, 13, 13);
+    background: url(heroimg.jpeg);
+ margin: 2px;
+ padding: 10px;
+    justify-content: center; /* Aligns content to the end (right) of the flex container */   /* Keeps content vertically centered */
+    text-align: center;
+   
+}
+
+.herobox{
+    position: absolute; 
+    border: 3px solid rgba(48, 20, 4, 0.76);
+    background-color: rgba(160, 82, 45, 0.9);
+     top: 20%;
+    right: 5%;
+    left:50% ;
+    width: 30%;
+    height:60% ;
+}
+
+.itemsbox{
+     display: inline;
+     grid-template-columns: repeat(4, 2fr);
+    display: grid;
+    align-items: center;
+    gap: 30px;
+}
+
+.items{
+  
+    background: rgba(160, 82, 45, 0.9);
+padding: 40px;
+border: 2px solid rgb(14, 13, 12);
+text-align: center;
+border-radius: 30px;
+}
+
+.background{
+    background-color: rgba(160, 82, 45, 0.9);
+   padding: 3px;
+   margin: 50px;
+   border-radius: 30px;
+}
+
+.socials {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.socialsstyle a{
+    display: inline-block;
+    background-color: rgba(160, 82, 45, 0.9);
+    color: rgb(5, 5, 5);
+    padding: 10px 15px;
+    margin: 0 8px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+h2, h1, h3 {
+    color: beige;
+}
+
+button {
+    background-color: #4b2207;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+    width: auto; 
+    margin-top: 10px;
+}
+button:hover {
+    background-color: #291203; /* Slightly darker blue on hover */
+}
+
+.topbutton{
+   float: right;
+   padding: 10px;
+}
+
+footer{
+    color: #070707;
+    font-size: larger;
+}
+p{
+    color: aliceblue;
+}
+
+.menu{
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4); /* Soft shadow like a book lying on a table */
+    border: 3px solid #684b25; /* Thin, soft border */
+    border-radius: 6px;
+     color: #eee7e7;
+    padding: 40px 20px;
+    background-color:  rgba(160, 82, 45, 0.9);
+    
+}
+
+.menutype{
+letter-spacing: 0.05em;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    text-align: center;
+    border: 5px solid #dad6d3;
+box-shadow: 0px 0px 15px rgb(230, 225, 225);
+    border-radius: 10px;
+}
+
+.menutype table {
+    width: 100%;
+    border-collapse: collapse; /* Removes double borders */
+    margin-bottom: 40px;
+}
+
+.menutype td {
+    padding: 12px 10px;
+    /* Use a dashed bottom border as a subtle separator */
+    border-bottom: 1px solid #E5D5C4; 
+     border-top: 2px solid #b1aeac;
+}
+
+.price-col {
+    text-align: left;
+    font-weight: bold;
+    color: #edf0e7; 
+    width: 5%; /* Keep the price column narrow */
+}
+
+.h3menu{
+    text-decoration: underline;
+}
+
+.contact-container {
+    display: flex; /* Makes the container a flex container */
+    justify-content: space-around; /* Distributes space around items */
+    align-items: flex-start; /* Aligns items to the start of the cross axis (top) */
+    padding: 5px;
+    background-color:  rgba(160, 82, 45, 0.9); /* Light background for the overall box */
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgb(3, 3, 15); /* Subtle shadow for the box */
+    max-width: 1000px; /* Limit the width of the container */
+    margin: 20px auto; /* Center the container on the page */
+    flex-wrap: wrap; /* Allow items to wrap on smaller screens */
+}
+
+.form-section, 
+.infosection {
+     flex: 5; /* Allows both sections to grow and shrink */
+    padding: 30px;
+      margin-right: 40px; /* Space between the form and info sections */
+    border-right: 1px solid #eee; /* Separator line */
+     margin-left: 20px; /* Space between the form and info sections */
+}
+
+.formgroup{
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+
+}
+
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Include padding and border in the element's total width and height */
+    font-size: 16px;
+
+}
+
