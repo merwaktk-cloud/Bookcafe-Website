@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Books & Brews</title>
+    <meta name="description" content="A cozy café and bookstore experience with handcrafted drinks, pastries, and warm atmosphere.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar" aria-label="Primary navigation">
+            <a class="brand" href="#top">
+                <img src="logo.png" alt="Books & Brews logo">
+                <span>Books & Brews</span>
+            </a>
+            <div class="nav-links">
+                <a href="#bestselling">Best Sellers</a>
+                <a href="#menu">Menu</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="top">
+            <div class="hero-overlay"></div>
+            <div class="hero-copy">
+                <p class="eyebrow">A cozy nook for coffee, books, and community</p>
+                <h1>Your Next Chapter Starts Here</h1>
+                <p class="hero-text">Enjoy handcrafted drinks, fresh pastries, and quiet corners designed for readers and conversation.</p>
+                <a class="hero-button" href="#menu">Explore the menu</a>
+            </div>
+        </section>
+
+        <section class="section-intro" aria-labelledby="top-sellers-title">
+            <div class="section-card">
+                <h2 id="top-sellers-title">Most Loved Flavors</h2>
+                <p>These bestselling treats and beverages have become customer favorites.</p>
+            </div>
+        </section>
+
+        <section class="items-section" id="bestselling">
+            <div class="items-grid">
+                <article class="item-card">
+                    <img src="Brown Butter Cinnamon Rolls.jpeg" alt="Brown butter cinnamon rolls">
+                    <h3>Cinnamon Rolls</h3>
+                    <p>Soft, buttery, and sprinkled with sweet cinnamon glaze.</p>
+                    <button type="button">View more</button>
+                </article>
+                <article class="item-card">
+                    <img src="Latte.jpeg" alt="Coffee latte">
+                    <h3>Coffee Latte</h3>
+                    <p>Rich espresso swirled with steamed milk and a creamy foam finish.</p>
+                    <button type="button">View more</button>
+                </article>
+                <article class="item-card">
+                    <img src="strawberry shortcake.jpeg" alt="Strawberry shortcake dessert">
+                    <h3>Strawberry Shortcake</h3>
+                    <p>Light cake layered with whipped cream and fresh strawberry slices.</p>
+                    <button type="button">View more</button>
+                </article>
+                <article class="item-card">
+                    <img src="Strawberry Matcha Latte _ Sift & Simmer.jpeg" alt="Strawberry matcha latte">
+                    <h3>Strawberry Matcha Latte</h3>
+                    <p>A fruity matcha twist served warm or iced.</p>
+                    <button type="button">View more</button>
+                </article>
+            </div>
+        </section>
+
+        <section class="menu-section" id="menu">
+            <div class="section-title">
+                <h2>The Books & Brews Menu</h2>
+                <p>From warm lattes to sweet pastries, find your perfect pairing.</p>
+            </div>
+            <div class="menu-grid">
+                <article class="menu-card">
+                    <h3>Chapter I: The Brews</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Drink</th>
+                                <th>Price (PKR)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>First Edition Latte (Seasonal Special)</td><td>PKR 1,540</td></tr>
+                            <tr><td>The Classic Americano</td><td>PKR 980</td></tr>
+                            <tr><td>Espresso Short Story</td><td>PKR 770</td></tr>
+                            <tr><td>Strawberry Matcha Latte</td><td>PKR 1,890</td></tr>
+                            <tr><td>Herbal Tea</td><td>PKR 1,120</td></tr>
+                        </tbody>
+                    </table>
+                </article>
+                <article class="menu-card">
+                    <h3>Chapter II: The Snacks</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Item</th>
+                                <th>Price</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>The Bookworm's Muffin (Blueberry Lemon)</td><td>PKR 910</td></tr>
+                            <tr><td>Croissant (Chocolate / Almond)</td><td>PKR 1,110</td></tr>
+                            <tr><td>The Epic Grilled Cheese Sandwich</td><td>PKR 2,100</td></tr>
+                            <tr><td>Strawberry Shortcake</td><td>PKR 1,260</td></tr>
+                            <tr><td>Brown Butter Cinnamon Rolls</td><td>PKR 1,400</td></tr>
+                        </tbody>
+                    </table>
+                </article>
+            </div>
+        </section>
+
+        <section class="contact-section" id="contact">
+            <div class="contact-grid">
+                <div class="contact-card contact-form">
+                    <h2>Get in Touch</h2>
+                    <p>Questions about our menu, events, or catering? Send us a message and we'll respond soon.</p>
+                    <form method="post" class="contact-form-inner">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="user_name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" name="user_email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="user_message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit">Send Message</button>
+                    </form>
+                </div>
+                <div class="contact-card contact-info">
+                    <h3>Other Ways to Connect</h3>
+                    <div class="contact-list">
+                        <div>
+                            <strong>Email</strong>
+                            <p><a href="mailto:support@booksbrews.com">support@booksbrews.com</a></p>
+                        </div>
+                        <div>
+                            <strong>Call</strong>
+                            <p>+92 XXX XXXXXX</p>
+                            <p>Mon–Fri, 9 AM – 7 PM EST</p>
+                        </div>
+                        <div>
+                            <strong>Visit</strong>
+                            <p>University Road</p>
+                            <p>Peshawar, 25000</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="socials-section">
+            <h2>Follow Us</h2>
+            <div class="social-links">
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+            </div>
+        </section>
+    </main>
+
+    <a class="top-button" href="#top">Back to top</a>
+
+    <footer class="site-footer">
+        <p>&copy; 2025 Books & Brews | ☕ Your Next Chapter Starts Here</p>
+    </footer>
+</body>
+</html>
